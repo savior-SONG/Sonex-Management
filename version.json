@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "version": "0.9.11.0",
+ "date": "2026-12-11",
+ "notes": [
+  [
+   "new",
+   "앱을 켤 때 온라인으로 라이선스를 확인합니다. 14일 안에 한 번은 인터넷에 연결된 채 앱을 켜야 하고, 기한 3일 전부터 알려 줍니다.",
+   "The license is checked online when the app starts. The app must be started while connected to the internet at least once every 14 days; a notice appears from 3 days before."
+  ],
+  [
+   "new",
+   "새 버전이 나오면 앱이 알려 줍니다. [지금 설치]를 누르면 받아서 설치 화면으로 이어지고, 받는 동안에도 계속 작업할 수 있습니다.",
+   "The app tells you when a new version is out. [Install now] downloads it and goes on to the setup window; you can keep working while it downloads."
+  ],
+  [
+   "chg",
+   "이 버전부터는 처음 실행할 때 인터넷 연결이 필요합니다.",
+   "From this version on, the first start needs an internet connection."
+  ]
+ ],
+ "file": {
+  "name": "SONEX-Setup-0.9.11.0.exe",
+  "size": 111249018,
+  "sha256": "de93aceb66ba35c4f2118d1d0ba686f17b70b8d34f0a565e0bc5500cf8ae1e0e",
+  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.11.0/SONEX-Setup-0.9.11.0.exe"
+ }
+}
