@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "0.9.11.1",
- "date": "2026-12-11",
+ "version": "0.9.11.2",
+ "date": "2026-12-14",
  "notes": [
   [
    "fix",
@@ -10,9 +10,9 @@
   ]
  ],
  "file": {
-  "name": "SONEX-Setup-0.9.11.1.exe",
-  "size": 111233296,
-  "sha256": "225894e277d8b3b113b82921b33945c827e1a757d9aba031d88559a8f8289221",
-  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.11.1/SONEX-Setup-0.9.11.1.exe"
+  "name": "SONEX-Setup-0.9.11.2.exe",
+  "size": 111236409,
+  "sha256": "9ef22fc080ec53c9b30629b802321bff8492247d44c30758c8b04cdebcf6d92f",
+  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.11.2/SONEX-Setup-0.9.11.2.exe"
  }
 }
