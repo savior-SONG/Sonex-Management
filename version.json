@@ -1,18 +1,53 @@
 {
  "format": 1,
- "version": "0.9.11.2",
- "date": "2026-12-14",
+ "version": "0.9.12.0",
+ "date": "2026-12-15",
  "notes": [
   [
+   "new",
+   "열린 프로그램이 없을 때 시작 화면이 나옵니다. 새 파일 · 열기와 최근에 연 프로그램을 바로 고를 수 있습니다.",
+   "A start screen is shown when no program is open: New, Open and your recent programs."
+  ],
+  [
+   "new",
+   "저장하지 못한 내용을 임시로 보관합니다. 앱이 갑자기 꺼져도 다음에 켤 때 복구할 수 있습니다(설정 → 편집기).",
+   "Unsaved text is kept as a draft. If the app closes unexpectedly, you can recover it at the next start (Settings → Editor)."
+  ],
+  [
+   "new",
+   "편집기 위에 지금 공정 이름과 줄 이동 칸이 생겼습니다. 공정을 고르거나 줄 번호를 넣어 바로 이동합니다.",
+   "The editor head shows the current process and a line box: pick a process or type a line number to jump there."
+  ],
+  [
+   "new",
+   "G85 / G89 보링 사이클을 지원합니다.",
+   "G85 / G89 boring cycles are supported."
+  ],
+  [
+   "imp",
+   "Backplot 알림의 줄 번호를 누르면 그 줄로 이동합니다. Backplot 위 막대에서 장비 · 소재 · 공구 준비 상태를 볼 수 있습니다.",
+   "Line numbers in Backplot notices are clickable. The bar above the Backplot shows whether machine, stock and tools are ready."
+  ],
+  [
+   "chg",
+   "앱이 시뮬레이션하지 않는 G 코드(G53 등)가 있는 줄은 건너뛰고 알림으로 알려 줍니다.",
+   "A block with a G code the app does not simulate (G53 etc.) is skipped and listed in a notice."
+  ],
+  [
+   "chg",
+   "원통 보간(G7.1) · 밀링 보간(G12.1) 중에 쓸 수 없는 지령은 실제 장비처럼 알람(P481 / P482)으로 멈춥니다.",
+   "Commands not allowed during cylindrical (G7.1) or milling interpolation (G12.1) stop with the machine's alarm (P481 / P482)."
+  ],
+  [
    "fix",
-   "알려진 버그를 수정하였습니다.",
-   "Fixed known bugs."
+   "드릴 · 탭 · 나사 사이클, G28, 매크로(IF / WHILE / GOTO) 해석의 여러 문제를 미쓰비시 매뉴얼 기준으로 고쳤습니다.",
+   "Fixed several problems in drilling / tapping / thread cycles, G28 and macros (IF / WHILE / GOTO) against the Mitsubishi manual."
   ]
  ],
  "file": {
-  "name": "SONEX-Setup-0.9.11.2.exe",
-  "size": 111236409,
-  "sha256": "9ef22fc080ec53c9b30629b802321bff8492247d44c30758c8b04cdebcf6d92f",
-  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.11.2/SONEX-Setup-0.9.11.2.exe"
+  "name": "SONEX-Setup-0.9.12.0.exe",
+  "size": 111198348,
+  "sha256": "78b3982fb01691f505907b46921e712747b98bd5da5c3cdc567faba76665a131",
+  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.12.0/SONEX-Setup-0.9.12.0.exe"
  }
 }
