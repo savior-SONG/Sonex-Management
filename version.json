@@ -1,53 +1,58 @@
 {
  "format": 1,
- "version": "0.9.12.0",
- "date": "2026-12-15",
+ "version": "0.9.13.0",
+ "date": "2026-12-18",
  "notes": [
   [
    "new",
-   "열린 프로그램이 없을 때 시작 화면이 나옵니다. 새 파일 · 열기와 최근에 연 프로그램을 바로 고를 수 있습니다.",
-   "A start screen is shown when no program is open: New, Open and your recent programs."
+   "G65 매크로 호출을 지원합니다. 인수를 넘겨 같은 폴더의 매크로 프로그램을 실행합니다.",
+   "G65 macro calls are supported: the macro program in the same folder runs with the arguments given."
   ],
   [
    "new",
-   "저장하지 못한 내용을 임시로 보관합니다. 앱이 갑자기 꺼져도 다음에 켤 때 복구할 수 있습니다(설정 → 편집기).",
-   "Unsaved text is kept as a draft. If the app closes unexpectedly, you can recover it at the next start (Settings → Editor)."
+   "크로스 사이클(G87 / G88 / G89 / G79)을 Y 방향으로도 쓸 수 있습니다. X를 적으면 X, Y를 적으면 Y 방향으로 가공합니다.",
+   "Cross cycles (G87 / G88 / G89 / G79) also work along Y: write X for X, Y for Y."
   ],
   [
    "new",
-   "편집기 위에 지금 공정 이름과 줄 이동 칸이 생겼습니다. 공정을 고르거나 줄 번호를 넣어 바로 이동합니다.",
-   "The editor head shows the current process and a line box: pick a process or type a line number to jump there."
+   "편집기에서 G / M 코드 위에 마우스를 두면 형식과 이 줄에 적은 값을 보여 줍니다(설정 → 편집기에서 끌 수 있음).",
+   "Rest the mouse on a G / M code in the editor to see its format and the values written in that line (Settings → Editor to switch off)."
   ],
   [
    "new",
-   "G85 / G89 보링 사이클을 지원합니다.",
-   "G85 / G89 boring cycles are supported."
+   "알람에 올바른 형식과 고칠 곳을 같이 보여 줍니다. 적혀 있지만 동작하지 않는 줄(깊이 없는 사이클, 이송 없는 절삭 등)은 \"확인할 줄\"로 알려 줍니다.",
+   "Alarms show the right format and what to fix. Lines that are written but do nothing (a cycle without depth, a cut without feed) are listed as \"lines to check\"."
   ],
   [
    "imp",
-   "Backplot 알림의 줄 번호를 누르면 그 줄로 이동합니다. Backplot 위 막대에서 장비 · 소재 · 공구 준비 상태를 볼 수 있습니다.",
-   "Line numbers in Backplot notices are clickable. The bar above the Backplot shows whether machine, stock and tools are ready."
+   "공구 매핑 창이 목록 + 상세 화면으로 바뀌었습니다. 헤더에 적은 공구 이름이 보이고, 치수가 헤더와 다르면 표시합니다.",
+   "The tool mapping window is now a list with details beside it. It shows the tool names from the header and marks a size that differs from the header."
   ],
   [
-   "chg",
-   "앱이 시뮬레이션하지 않는 G 코드(G53 등)가 있는 줄은 건너뛰고 알림으로 알려 줍니다.",
-   "A block with a G code the app does not simulate (G53 etc.) is skipped and listed in a notice."
+   "imp",
+   "시뮬레이션 중 프로그램을 고쳐도 보고 있던 시점이 그대로 유지됩니다.",
+   "The Backplot view stays as you left it when the program is edited."
   ],
   [
-   "chg",
-   "원통 보간(G7.1) · 밀링 보간(G12.1) 중에 쓸 수 없는 지령은 실제 장비처럼 알람(P481 / P482)으로 멈춥니다.",
-   "Commands not allowed during cylindrical (G7.1) or milling interpolation (G12.1) stop with the machine's alarm (P481 / P482)."
+   "imp",
+   "시작 화면의 최근 프로그램을 × 버튼으로 목록에서 지웁니다.",
+   "Recent programs on the start screen are removed with an × button."
   ],
   [
    "fix",
-   "드릴 · 탭 · 나사 사이클, G28, 매크로(IF / WHILE / GOTO) 해석의 여러 문제를 미쓰비시 매뉴얼 기준으로 고쳤습니다.",
-   "Fixed several problems in drilling / tapping / thread cycles, G28 and macros (IF / WHILE / GOTO) against the Mitsubishi manual."
+   "SUB에서 공구 호출 뒤 G50 줄에서 공구가 이동하는 것처럼 보이던 문제를 고쳤습니다.",
+   "Fixed the tool appearing to move on a G50 line after a tool call in SUB."
+  ],
+  [
+   "fix",
+   "공구 매핑에서 SUB 공구 이름이 잘못 나오던 문제를 고쳤습니다.",
+   "Fixed wrong SUB tool names in the tool mapping window."
   ]
  ],
  "file": {
-  "name": "SONEX-Setup-0.9.12.0.exe",
-  "size": 111198348,
-  "sha256": "78b3982fb01691f505907b46921e712747b98bd5da5c3cdc567faba76665a131",
-  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.12.0/SONEX-Setup-0.9.12.0.exe"
+  "name": "SONEX-Setup-0.9.13.0.exe",
+  "size": 111257144,
+  "sha256": "c3136d3bff222f846c190aa2ec86d11e841063e1b48ed4105fa50fed0aaffd92",
+  "url": "https://github.com/savior-SONG/Sonex-Management/releases/download/v0.9.13.0/SONEX-Setup-0.9.13.0.exe"
  }
 }
